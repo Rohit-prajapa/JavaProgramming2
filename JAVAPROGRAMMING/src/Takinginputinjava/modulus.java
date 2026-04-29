@@ -1,0 +1,18 @@
+package Takinginputinjava;
+import java.util.Scanner;
+public class modulus {
+    static void main() {
+        Scanner sc=new Scanner(System.in);
+        int a;
+        System.out.print("enter the 1st number");
+        a=sc.nextInt();
+
+        int b;
+        System.out.print("enter the 2nd number");
+        b=sc.nextInt();
+
+        int c=a%b;
+        System.out.println("a modulus b is : " +c);
+
+    }
+}
